@@ -1,0 +1,74 @@
+{
+    "balls": [
+        {
+            "name": "Poke Ball",
+            "catchMultiplier": 1.0,
+            "price": 200
+        },
+        {
+            "name": "Great Ball",
+            "catchMultiplier": 1.5,
+            "price": 600
+        },
+        {
+            "name": "Ultra Ball",
+            "catchMultiplier": 2.0,
+            "price": 1200
+        },
+        {
+            "name": "Dusk Ball",
+            "catchMultiplier": 2.5,
+            "price": 1350
+        },
+        {
+            "name": "Fast Ball",
+            "catchMultiplier": 4.0,
+            "price": 1200
+        },
+        {
+            "name": "Friend Ball",
+            "catchMultiplier": 2.5,
+            "price": 800
+        },
+        {
+            "name": "Heal Ball",
+            "catchMultiplier": 1.25,
+            "price": 400
+        },
+        {
+            "name": "Heavy Ball",
+            "catchMultiplier": 4.0,
+            "price": 2700
+        },
+        {
+            "name": "Level Ball",
+            "catchMultiplier": 4.0,
+            "price": 1250
+        },
+        {
+            "name": "Luxury Ball",
+            "catchMultiplier": 2.0,
+            "price": 1000
+        },
+        {
+            "name": "Moon Ball",
+            "catchMultiplier": 4.0,
+            "price": 1000
+        },
+        {
+            "name": "Nest Ball",
+            "catchMultiplier": 1.2,
+            "price": 1000
+        },
+        {
+            "name": "Net Ball",
+            "catchMultiplier": 3.5,
+            "price": 1350
+        },
+        {
+            "name": "Quick Ball",
+            "catchMultiplier": 5.0,
+            "price": 1200
+        }
+    ]
+}
